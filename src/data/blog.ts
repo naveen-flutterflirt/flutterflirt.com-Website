@@ -160,4 +160,24 @@ export const blogs = [
     readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1200&auto=format&fit=crop&q=80",
   },
+  {
+    slug: "real-time-executive-kpi-intelligence-power-bi-microsoft-fabric",
+    title: "Real-Time Executive KPI Intelligence: Turning Raw ERP Data into Instant Decisions with Power BI & Microsoft Fabric",
+    excerpt:
+      "How modern enterprises replace stale Friday-afternoon spreadsheets with live Microsoft Fabric lakehouses and Power BI semantic models wired directly into Dynamics 365.",
+    category: "BI & Analytics",
+    date: "Dec 01, 2026",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&auto=format&fit=crop&q=80",
+  },
+  {
+    slug: "zero-trust-security-compliance-cloud-erp-dynamics-365-azure",
+    title: "Zero-Trust Security & Compliance in Cloud ERP: Protecting Dynamics 365 & Azure Workloads at Enterprise Scale",
+    excerpt:
+      "A practical security blueprint covering Microsoft Entra ID Conditional Access, private Azure endpoints, Segregation of Duties (SoD), and continuous audit logging for modern ERP.",
+    category: "Azure & Security",
+    date: "Dec 01, 2026",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&auto=format&fit=crop&q=80",
+  },
 ];
