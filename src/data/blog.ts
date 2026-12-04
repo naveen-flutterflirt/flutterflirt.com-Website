@@ -180,4 +180,14 @@ export const blogs = [
     readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&auto=format&fit=crop&q=80",
   },
+  {
+    slug: "fmcg-distributor-erp-unifying-van-sales-godown-fleet-and-finance",
+    title: "FMCG Distributor ERP: Unifying Van Sales, Godown Inventory, Fleet Delivery, and Financial Settlements",
+    excerpt:
+      "How modern FMCG distributors replace fragmented spreadsheets with a unified web-based ERP—connecting order capture, van sales, beat routing, godown inventory, trade schemes, and collections in real time.",
+    category: "ERP & Distribution",
+    date: "Dec 04, 2026",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&auto=format&fit=crop&q=80",
+  },
 ];
