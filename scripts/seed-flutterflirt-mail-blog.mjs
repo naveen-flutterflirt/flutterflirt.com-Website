@@ -41,7 +41,8 @@ async function runSeed() {
   }
 
   // 2. Upload Image to S3 via /api/admin/upload
-  let uploadedImageUrl = "/blog/flutterflirt-mail-hero.jpg";
+  let uploadedImageUrl =
+    "https://raw.githubusercontent.com/naveen-flutterflirt/flutterflirt.com-Website/main/public/blog/flutterflirt-mail-hero.jpg";
   try {
     const fileBuffer = fs.readFileSync(IMAGE_PATH);
     const blob = new Blob([fileBuffer], { type: "image/jpeg" });
@@ -58,16 +59,14 @@ async function runSeed() {
 
     if (!uploadRes.ok) {
       const errText = await uploadRes.text();
-      console.error(`❌ Image upload failed (${uploadRes.status}):`, errText);
-      process.exit(1);
+      console.warn(`⚠️ S3 image upload unavailable (${uploadRes.status}), using local static asset /blog/flutterflirt-mail-hero.jpg:`, errText);
+    } else {
+      const uploadData = await uploadRes.json();
+      uploadedImageUrl = uploadData.imageUrl || uploadData.url || uploadData.data?.imageUrl || uploadedImageUrl;
+      console.log("✅ Uploaded image to S3:", uploadedImageUrl);
     }
-
-    const uploadData = await uploadRes.json();
-    uploadedImageUrl = uploadData.imageUrl || uploadData.url || uploadData.data?.imageUrl;
-    console.log("✅ Uploaded image to S3:", uploadedImageUrl);
   } catch (err) {
-    console.error("❌ Error uploading image:", err.message);
-    process.exit(1);
+    console.warn("⚠️ Error uploading image to S3, using local static asset:", err.message);
   }
 
   // 3. Publish Blog
