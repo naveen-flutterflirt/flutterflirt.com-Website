@@ -268,6 +268,7 @@ export default async function BlogPost({
               width={1200}
               height={675}
               className="aspect-video w-full object-cover object-top"
+              unoptimized
               priority
             />
           </div>
@@ -453,6 +454,7 @@ export default async function BlogPost({
                         fill
                         sizes="(max-width: 768px) 100vw, 33vw"
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
+                        unoptimized
                       />
                     </div>
                     <div className="flex flex-col justify-center">
