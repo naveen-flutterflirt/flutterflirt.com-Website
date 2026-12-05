@@ -190,4 +190,14 @@ export const blogs = [
     readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&auto=format&fit=crop&q=80",
   },
+  {
+    slug: "introducing-flutterflirt-mail-modern-self-hosted-email-platform",
+    title: "Introducing FlutterFlirt Mail: A Modern, Self-Hosted Email Platform Built for Control and Security",
+    excerpt:
+      "The story and containerized microservice architecture behind FlutterFlirt Mail—combining Postfix, Rspamd, Dovecot, PostgreSQL 16, Next.js 14 webmail, and automated DKIM/SPF/DMARC security.",
+    category: "Cloud & Infrastructure",
+    date: "Dec 05, 2026",
+    readTime: "5 min read",
+    image: "/blog/flutterflirt-mail-hero.jpg",
+  },
 ];
