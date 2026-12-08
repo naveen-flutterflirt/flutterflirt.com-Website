@@ -200,4 +200,14 @@ export const blogs = [
     readTime: "5 min read",
     image: "/blog/flutterflirt-mail-hero.jpg",
   },
+  {
+    slug: "bizbox-app-store-modular-business-app-marketplace-modern-commerce",
+    title: "BizBox App Store: A Modular Business App Marketplace Built for Modern Commerce",
+    excerpt:
+      "Explore how FlutterFlirt’s BizBox App Store eliminates operational fragmentation by letting business owners discover, purchase via Razorpay, and deploy POS, ERP, and inventory apps onto their Edge hardware in minutes.",
+    category: "BizBox & ERP",
+    date: "Dec 08, 2026",
+    readTime: "5 min read",
+    image: "/blog/bizbox-app-store-hero.jpg",
+  },
 ];
