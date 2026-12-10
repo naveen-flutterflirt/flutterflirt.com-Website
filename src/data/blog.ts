@@ -210,4 +210,14 @@ export const blogs = [
     readTime: "5 min read",
     image: "/blog/bizbox-app-store-hero.jpg",
   },
+  {
+    slug: "introducing-flutterflirt-mail-fast-private-ai-powered-business-email-on-your-own-domain",
+    title: "Introducing FlutterFlirt Mail: Fast, Private, AI-Powered Business Email on Your Own Domain",
+    excerpt:
+      "Discover FlutterFlirt Mail—a modern, multi-tenant business email platform with custom domains, AI-assisted drafting & smart replies, built-in Calendar, Contacts & Tasks, 2048-bit DKIM/SPF/DMARC security, and transparent ₹99/mo pricing.",
+    category: "FlutterFlirt Mail",
+    date: "Dec 10, 2026",
+    readTime: "7 min read",
+    image: "/blog/flutterflirt-mail-ai-hero.jpg",
+  },
 ];
