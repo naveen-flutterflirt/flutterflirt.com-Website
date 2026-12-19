@@ -220,4 +220,14 @@ export const blogs = [
     readTime: "7 min read",
     image: "/blog/flutterflirt-mail-ai-hero.jpg",
   },
+  {
+    slug: "flutterflirt-connect-unified-team-messaging-instant-meetings-and-huddles",
+    title: "FlutterFlirt Connect: Unified Team Messaging, Instant Meetings & Huddles",
+    excerpt:
+      "FlutterFlirt Connect is a full-stack, multi-tenant team collaboration platform available on Web and Mobile (Android) that brings real-time messaging, Google Meet-style video meetings, audio huddles, and AWS S3 file sharing into one place.",
+    category: "FlutterFlirt Connect",
+    date: "Dec 19, 2026",
+    readTime: "5 min read",
+    image: "/blog/flutterflirt-connect-hero.jpg",
+  },
 ];
